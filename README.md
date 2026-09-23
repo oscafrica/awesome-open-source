@@ -50,6 +50,7 @@
    - [Good First Issue](https://goodfirstissue.dev) - A collection of easy pickings from popular OSS projects.
    - [Good First Issues](https://goodfirstissues.com) - Find great OSS projects, discover issues and repositories with good first issue and help wanted labels.
    - [Up For Grabs](https://up-for-grabs.net) - A list of projects which have curated tasks specifically for new contributors.
+   - [helpmehack](https://www.helpmehack.tech/) - Find open-source repositories and review issue availability warnings and contribution guidance before continuing on GitHub.
    - [First Contributions](https://firstcontributions.github.io) - A hands-on tutorial that walks you through contributions workflow on GitHub.
    - [Contributor Ninja](https://contributor.ninja) - A platform to find GitHub issues in several languages.
    - [Gauger](https://gauger.io/contrib) - Find beginner friendly OSS projects to work on.
