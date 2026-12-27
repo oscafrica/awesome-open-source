@@ -31,6 +31,7 @@
 
    - [Made in Nigeria](https://github.com/acekyd/made-in-nigeria) — A curation of awesome tools built by Nigerians 🇳🇬.
    - [Made in Kenya](https://github.com/MadeInKenya/madeinkenya.github.io) — A curation of awesome tools built by Kenyans 🇰🇪.
+   - [Awesome Kenya Software](https://github.com/zinduahub/awesome-kenya-software) — A curated list of Kenyan and East African software, M-Pesa/eTIMS tools and open-source projects maintained by [Zindua](https://zinduahub.ke) 🇰🇪.
    - [Made in Ghana](https://github.com/viclotana/MadeInGhana) — A curation of awesome tools built by Ghanaians 🇬🇭.
    - [Made in Zambia](https://github.com/ZambianTech/made-in-zambia) — A curation of awesome tools built by Zambians 🇿🇲.
    - [Made in Cameroon](https://osscameroon.com/projects) — A curation of awesome tools built by Cameroonians 🇨🇲.
