@@ -71,6 +71,7 @@
    - [COSS Playbook](https://github.com/heathermeeker/COSSPlaybook/blob/main/Playbook.MD) — Steps and considerations to create a commercial open source business.
    - [The Sovereign Tech Fund](https://sovereigntechfund.de/programs) — STF supports the development, improvement, and maintenance of open digital infrastructure with the goal of sustainably strengthening the open-source ecosystem.
    - [Fellowship for Maintainers](https://sovereigntechfund.de/programs/fellowship) — A pilot program to pay maintainers of critical open-source technologies.
+   - [Buy Me a Tokens](https://buymeatokens.com) — An open-source platform where supporters help fund the AI tokens behind a developer's work, with 0% platform commission.
 
 </details>
 
